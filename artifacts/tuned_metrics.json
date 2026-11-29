@@ -1,0 +1,34 @@
+{
+  "TextCNN_MultiScale": {
+    "arch": "TextCNN_MultiScale",
+    "best_hp": {
+      "maxlen": 80,
+      "embed_dim": 64,
+      "units": 64,
+      "dropout_rate": 0.5,
+      "learning_rate": 0.0005,
+      "batch_size": 256
+    },
+    "val_acc": 91.87,
+    "val_f1": 91.86,
+    "test_acc": 92.21,
+    "test_f1": 92.2,
+    "params": 1661956
+  },
+  "Bi-LSTM": {
+    "arch": "Bi-LSTM",
+    "best_hp": {
+      "maxlen": 60,
+      "embed_dim": 64,
+      "units": 64,
+      "dropout_rate": 0.5,
+      "learning_rate": 0.001,
+      "batch_size": 128
+    },
+    "val_acc": 91.82,
+    "val_f1": 91.8,
+    "test_acc": 92.02,
+    "test_f1": 91.99,
+    "params": 1674564
+  }
+}
