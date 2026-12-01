@@ -1,0 +1,21 @@
+#,Headline,True,TextCNN Pred,TextCNN OK,Bi-LSTM Pred,Bi-LSTM OK
+1,UN Security Council holds emergency talks over R...,World,World (98.0%),✅,World (96.6%),✅
+2,European Union leaders meet in Brussels to final...,World,World (72.6%),✅,World (74.7%),✅
+3,Earthquake relief teams arrive in eastern Turkey...,World,World (69.7%),✅,World (86.0%),✅
+4,Foreign ministers sign bilateral water-sharing t...,World,World (99.3%),✅,World (76.1%),✅
+5,Peacekeeping mission expands mandate in West Afr...,World,World (96.1%),✅,World (96.4%),✅
+6,Real Madrid advances to Champions League semifin...,Sports,Sports (98.8%),✅,Sports (95.9%),✅
+7,Olympic marathon gold medalist breaks course rec...,Sports,Sports (98.0%),✅,Sports (93.9%),✅
+8,NBA Western Conference finals head to Game 7 aft...,Sports,Sports (99.3%),✅,Sports (92.7%),✅
+9,Formula 1 team unveils aerodynamic floor upgrade...,Sports,Sports (99.5%),✅,Sports (95.0%),✅
+10,Tennis world number one withdraws from tournamen...,Sports,Sports (93.7%),✅,Sports (84.5%),✅
+11,Federal Reserve holds benchmark interest rates s...,Business,Business (99.8%),✅,Business (96.9%),✅
+12,Global crude oil prices drop to 93 dollars per b...,Business,Business (98.5%),✅,Business (95.5%),✅
+13,S&P Global upgrades sovereign local-currency cre...,Business,Business (98.3%),✅,Business (95.7%),✅
+14,Major airline reports record third-quarter reven...,Business,Business (83.4%),✅,Business (78.2%),✅
+15,Retail giant announces supply-chain restructurin...,Business,Business (98.6%),✅,Business (93.2%),✅
+16,Open-source AI lab releases quantized multimodal...,Sci/Tech,Sci/Tech (98.9%),✅,Sci/Tech (84.4%),✅
+17,Quantum computing researchers demonstrate error-...,Sci/Tech,Sci/Tech (97.8%),✅,Sci/Tech (65.9%),✅
+18,Cybersecurity agency issues urgent patch advisor...,Sci/Tech,Sci/Tech (99.5%),✅,Sci/Tech (96.9%),✅
+19,Space agency launches next-generation weather sa...,Sci/Tech,Sci/Tech (98.1%),✅,Sci/Tech (92.6%),✅
+20,Semiconductor manufacturer begins volume product...,Sci/Tech,Business (74.5%),❌,Sci/Tech (72.2%),✅
